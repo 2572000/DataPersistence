@@ -1,0 +1,9 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+@BaseUrl=https://localhost:7186
+
+
+
+### Get Product Page
+##
+GET {{BaseUrl}}/api/Product/5
+
